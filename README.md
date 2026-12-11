@@ -1,6 +1,6 @@
 # BlackNode Engine
 
-Josh's personal game engine: the official Godot 4.7.2 web editor, self-hosted on GitHub Pages and wrapped in the UI from his Perchance "Godot Web Editor" generator (`vuhtodow3c`).
+A personal game engine: the official Godot 4.7.2 web editor, self-hosted on GitHub Pages and wrapped in the UI from his Perchance "Godot Web Editor" generator (`vuhtodow3c`).
 
 Live: https://blacknodedev.github.io/blacknode-engine/
 
